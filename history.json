@@ -1,0 +1,208 @@
+[
+    {
+        "timestamp": "2026-01-05 17:57:50",
+        "content": "Modify the fake news detection system so that it does not rely on URLs, source names, or links to de...",
+        "result": "Fake News",
+        "confidence": 73.05,
+        "source": "Manual Text",
+        "sentiment": "Neutral"
+    },
+    {
+        "timestamp": "2026-01-05 17:53:45",
+        "content": "Syria’s new interim government has started the process to rebuild the armed forces, but challenges l...",
+        "result": "Real News",
+        "confidence": 95.0,
+        "source": "aljazeera.com",
+        "sentiment": "Negative"
+    },
+    {
+        "timestamp": "2026-01-05 17:52:12",
+        "content": "Venezuela after Maduro: Oil, power and the limits of intervention\nFor oil markets, Venezuela is a fo...",
+        "result": "Real News",
+        "confidence": 54.15,
+        "source": "Manual Text",
+        "sentiment": "Neutral"
+    },
+    {
+        "timestamp": "2026-01-05 17:36:53",
+        "content": "For oil markets, Venezuela is a footnote in an age of abundance. For the Middle East, it’s a reminde...",
+        "result": "Real News",
+        "confidence": 95.0,
+        "source": "aljazeera.com",
+        "sentiment": "Negative"
+    },
+    {
+        "timestamp": "2026-01-05 15:35:29",
+        "content": "Donald Trump has warned Venezuela's new leader Delcy Rodríguez she could \"pay a very big price, prob...",
+        "result": "Real World News",
+        "confidence": 95.0,
+        "source": "bbc.com",
+        "sentiment": "Negative"
+    },
+    {
+        "timestamp": "2026-01-05 11:36:53",
+        "content": "My name  is nadeem hussain",
+        "result": "Fake News",
+        "confidence": "78.6%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-05 10:30:28",
+        "content": "My supervise name is shafuq Arshadears in corruption case",
+        "result": "Fake News",
+        "confidence": "51.7%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-05 10:26:59",
+        "content": "Ex-Pakistan PM Imran KhanImran Khan Cas Isuu and wife sentenced to 17 years in corruption case",
+        "result": "Fake News",
+        "confidence": "54.4%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-05 08:58:52",
+        "content": "Ex-Pakistan PM Imran Khan and wife sentenced to 17 years in corruption case",
+        "result": "Real World News",
+        "confidence": "50.8%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:17:09",
+        "content": "My name is Baloch ganster\n",
+        "result": "Fake News",
+        "confidence": "68.2%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:09:44",
+        "content": "Ex-Pakistan PM Imran Khan and wife sentenced to 17 years in corruption case\nKhan and his wife have d...",
+        "result": "Real World News",
+        "confidence": "58.2%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:03:25",
+        "content": "Ex-Pakistan PM Imran Khan and wife sentenced to 17 years in corruption case",
+        "result": "Real World News",
+        "confidence": "50.8%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:02:17",
+        "content": "Spies, drones and blowtorches: How the US captured Maduro",
+        "result": "Fake News",
+        "confidence": "83.9%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:02:12",
+        "content": "Spies, drones and blowtorches: How the US captured Maduro",
+        "result": "Fake News",
+        "confidence": "83.9%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 19:00:38",
+        "content": "Sporadic protests in Tehran as clashes reported in Iran’s west",
+        "result": "Fake News",
+        "confidence": "52.4%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:51:02",
+        "content": "Sporadic protests in Tehran as clashes reported in Iran’s west",
+        "result": "Fake News",
+        "confidence": "52.4%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:48:12",
+        "content": "Sporadic protests in Tehran as clashes reported in Iran’s west",
+        "result": "Fake News",
+        "confidence": "52.4%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:47:06",
+        "content": "ہالی وڈ کی معروف اداکارہ انجلینا جولی کا رفح کراسنگ کے مصری حصے کا دورہ",
+        "result": "Fake News",
+        "confidence": "72.8%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:46:37",
+        "content": "ہالی وڈ کی معروف اداکارہ انجلینا جولی کا رفح کراسنگ کے مصری حصے کا دورہ",
+        "result": "Fake News",
+        "confidence": "72.8%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:45:21",
+        "content": "Ex-Pakistan PM Imran Khan and wife sentenced to 17 years in corruption case",
+        "result": "Real World News",
+        "confidence": "50.8%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:44:29",
+        "content": "وینزویلا کے صدر امریکی جیل میں، سپریم کورٹ کا نائب صدر کو صدارت سنبھالنے کا حکم\n",
+        "result": "Fake News",
+        "confidence": "75.7%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:43:58",
+        "content": "Scientists have confirmed that drinking two cups of salt water every morning can cure all types of c...",
+        "result": "Fake News",
+        "confidence": "76.5%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:40:21",
+        "content": "Scientists have confirmed that drinking two cups of salt water every morning can cure all types of c...",
+        "result": "Real World News",
+        "confidence": "76.5%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:37:12",
+        "content": "Helo my name is nadeem i how dangesous killer\n",
+        "result": "Real World News",
+        "confidence": "71.3%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:36:27",
+        "content": "وEx-Pakistan PM Imran Khan and wife sentenced to 17 years in corruption case",
+        "result": "Real World News",
+        "confidence": "51.2%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:34:47",
+        "content": "وینزویلا کے صدر امریکی جیل میں، سپریم کورٹ کا نائب صدر کو صدارت سنبھالنے کا حکم",
+        "result": "Real World News",
+        "confidence": "75.7%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:31:42",
+        "content": "وینزویلا کے صدر امریکی جیل میں، سپریم کورٹ کا نائب صدر کو صدارت سنبھالنے کا حکم",
+        "result": "Real World News",
+        "confidence": "75.7%",
+        "source": "Manual Text"
+    },
+    {
+        "timestamp": "2026-01-04 18:27:26",
+        "content": "وینزویلا کے صدر امریکی جیل میں، سپریم کورٹ کا نائب صدر کو صدارت سنبھالنے کا حکم",
+        "result": "Real World News",
+        "confidence": "75.7%"
+    },
+    {
+        "timestamp": "2026-01-04 18:23:56",
+        "content": "وینزویلا کے صدر امریکی جیل میں، سپریم کورٹ کا نائب صدر کو صدارت سنبھالنے کا حکم",
+        "result": "Real World News",
+        "confidence": "75.7%"
+    }
+]
